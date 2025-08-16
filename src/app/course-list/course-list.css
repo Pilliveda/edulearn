@@ -1,0 +1,29 @@
+/* Style for the course list */
+ul {
+  list-style: none;          /* Remove default bullets */
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  margin-bottom: 15px;       /* Space between list items */
+  padding: 10px;             /* Inner padding for better readability */
+  border: 1px solid #ccc;    /* Light border around each item */
+  border-radius: 5px;        /* Rounded corners */
+  background-color: #f9f9f9; /* Light background color */
+}
+
+/* Style for the "View Details" button */
+button {
+  margin-left: 10px;         /* Space between title and button */
+  padding: 5px 10px;
+  border: none;
+  background-color: #007bff; /* Blue color */
+  color: white;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}

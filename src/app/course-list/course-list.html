@@ -1,0 +1,26 @@
+<h2>Course List</h2>
+
+<!-- Add New Course/Book Form -->
+<div style="margin-bottom: 20px; padding: 10px; border: 1px solid #ccc;">
+  <h3>Add a New Course/Book</h3>
+  <input [(ngModel)]="newTitle" placeholder="Enter title" style="margin-right:10px;">
+  <input [(ngModel)]="newDescription" placeholder="Enter description" style="margin-right:10px;">
+  <button (click)="addCourse()">Add</button>
+</div>
+
+<!-- Display List of Courses -->
+<ul>
+  <li *ngFor="let course of courses">
+    {{ course.title }}
+    <!-- View Details Button -->
+    <button (click)="selectCourse(course)">View Details</button>
+    <!-- Delete Button -->
+    <button (click)="deleteCourse(course.id)">Delete</button>
+  </li>
+</ul>
+
+<!-- Course Detail Component -->
+<app-course-detail 
+  [course]="selectedCourse" 
+  (courseChange)="courses[$event.id - 1] = $event">
+</app-course-detail>

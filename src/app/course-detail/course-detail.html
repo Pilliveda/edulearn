@@ -1,0 +1,26 @@
+<div *ngIf="course">
+  <h3>Course Details</h3>
+  
+  <!-- Course ID (read-only) -->
+  <p>ID: {{ course.id }}</p>
+
+  <!-- Title Field -->
+  <label for="title">Title:</label>
+  <input id="title"
+         [(ngModel)]="course.title"
+         style="margin-left: 10px; width: 300px; margin-bottom: 10px;">
+  
+  <br><br>
+
+  <!-- Description Field -->
+  <label for="description">Description:</label>
+  <textarea id="description"
+            [(ngModel)]="course.description"
+            rows="2"
+            style="margin-left: 10px; width: 300px; vertical-align: top;"></textarea>
+  
+  <br><br>
+
+  <!-- Update Button -->
+  <button (click)="updateCourse()">Update</button>
+</div>
